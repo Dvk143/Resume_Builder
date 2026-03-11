@@ -1,0 +1,11 @@
+{
+  "name": "resume-builder",
+  "version": "1.0.0",
+  "description": "India's Top Resume Builder – React + Node.js",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && node server.js",
+    "dev": "start /B npm run dev:backend && npm run dev:frontend",
+    "install:all": "cd frontend && npm install && cd ../backend && npm install"
+  }
+}
